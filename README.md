@@ -1,33 +1,33 @@
-🚀 Escape The System
+# 🚀 Escape The System
 
-An interactive story-based escape game built using React and Node.js.
-Players must answer questions correctly to progress through the story and escape the system.
+> A story-driven interactive escape game built using React and Node.js.
 
-🎮 About The Game
+Escape The System is a quiz-based adventure game where players must answer questions correctly to progress through a suspense-driven storyline. Each answer affects the journey and determines the final outcome.
 
-Escape The System is a story-driven quiz adventure where:
+---
 
-Each correct answer unlocks the next stage
+## 🎮 About The Game
 
-Wrong answers trigger suspense effects
+Escape The System combines storytelling with interactive quiz mechanics.
 
-The story evolves as the player progresses
+### 🔹 Gameplay Features
+- ✅ Correct answers unlock the next stage
+- ⚠️ Wrong answers trigger suspense effects
+- 📖 Story evolves as the player progresses
+- 🏁 Multiple possible endings based on performance
 
-Multiple outcomes are possible depending on performance
+This project was developed as part of a learning journey to strengthen skills in frontend and backend development.
 
-This project was built as part of a learning project to improve skills in:
+---
 
-React
+## 🛠 Tech Stack
 
-Node.js
-Game logic implementation
-State management
-Interactive UI design
+- **React** – Frontend UI
+- **Node.js** – Backend / Game Logic
+- **JavaScript (ES6+)** – Core logic implementation
+- **CSS** – Styling and layout
 
-🛠 Tech Stack
-React
-Node.js
+---
 
-JavaScript (ES6+)
+## 📂 Project Structure
 
-CSS
