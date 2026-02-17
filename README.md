@@ -30,4 +30,14 @@ This project was developed as part of a learning journey to strengthen skills in
 ---
 
 ## 📂 Project Structure
-
+escape-the-system/
+│
+├── public/
+├── src/
+│ ├── components/
+│ ├── App.js
+│ └── index.js
+│
+├── package.json
+├── package-lock.json
+└── README.md
